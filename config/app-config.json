@@ -1,0 +1,23 @@
+{
+  "port": 3000,
+  "ollama_base_url": "http://localhost:11434",
+  "log_level": "info",
+  "max_file_size": 52428800,
+  "allowed_extensions": [".pdf", ".txt", ".md", ".docx", ".html"],
+  "data_retention_days": 30,
+  "max_bots_per_user": 10,
+  "rate_limiting": {
+    "requests_per_minute": 60,
+    "requests_per_hour": 1000
+  },
+  "security": {
+    "cors_origins": ["http://localhost:3000", "http://localhost:3001"],
+    "enable_cors": true,
+    "trust_proxy": false
+  },
+  "performance": {
+    "cache_ttl": 3600,
+    "max_concurrent_requests": 10,
+    "request_timeout": 30000
+  }
+}

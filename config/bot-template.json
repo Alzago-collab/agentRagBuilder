@@ -1,0 +1,13 @@
+{
+  "bot_name": "",
+  "description": "",
+  "model_generation": "llama3.1",
+  "model_embedding": "bge-m3",
+  "chunk_size": 800,
+  "chunk_overlap": 150,
+  "top_k": 3,
+  "prompt_template": "En te basant sur le contexte suivant : {{context}}. Réponds précisément à la question : {{question}}.",
+  "index_path": "",
+  "docs_path": "",
+  "version": "1.0"
+}

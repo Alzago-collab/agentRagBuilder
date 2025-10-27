@@ -1,0 +1,19 @@
+{
+  "chunk_size": 800,
+  "chunk_overlap": 150,
+  "top_k": 3,
+  "temperature": 0.7,
+  "max_tokens": 1000,
+  "embedding_model": "bge-m3",
+  "generation_models": {
+    "fast": "phi3",
+    "balanced": "llama3.1",
+    "precise": "mistral"
+  },
+  "prompt_templates": {
+    "default": "En te basant sur le contexte suivant : {{context}}. Réponds précisément à la question : {{question}}.",
+    "detailed": "Contexte fourni : {{context}}\n\nQuestion : {{question}}\n\nRéponds de manière détaillée et précise en te basant uniquement sur le contexte fourni.",
+    "concise": "Contexte : {{context}}\nQuestion : {{question}}\nRéponse courte et directe :",
+    "technical": "Documentation technique : {{context}}\n\nQuestion technique : {{question}}\n\nFournis une réponse technique précise basée sur la documentation :"
+  }
+}
